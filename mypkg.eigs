@@ -1,7 +1,7 @@
 # mypkg — replace this with a one-line description of your package.
 #
 # An EigenScript package is a git repo with:
-#   - eigs.json at the root (name, version, deps)
+#   - eigs.json at the root (name, version, requires, deps)
 #   - <name>.eigs at the root (this file) as the entry point
 #
 # When a consumer runs `eigenscript --pkg add <owner>/mypkg <git-url> [tag]`,

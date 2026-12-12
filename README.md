@@ -8,7 +8,7 @@ by anyone with `eigenscript --pkg add`.
 
 ```
 .
-├── eigs.json          # manifest: name, version, deps
+├── eigs.json          # manifest: name, version, requires, deps
 ├── mypkg.eigs         # entry point — must match eigs.json's `name`
 ├── tests/
 │   └── test_smoke.sh  # consumer-shaped integration test
@@ -37,6 +37,10 @@ are visible inside the module file but not to importers.
    `-`). Underscores are fine; keep names short.
 2. Rename `mypkg.eigs` to `<your-name>.eigs`.
 3. Edit `eigs.json` — set `name` to match.
+   Leave `"requires": []` for packages that need only the core runtime.
+   If your package needs a runtime capability, declare it here, for
+   example `"requires": ["http"]` for the HTTP extension. See the
+   [package specification](https://github.com/InauguralSystems/EigenScript/blob/main/docs/PACKAGE_SPEC.md).
 4. Update this README and the entry point's banner comment.
 
 ## Develop locally
