@@ -40,7 +40,7 @@ are visible inside the module file but not to importers.
    Leave `"requires": []` for packages that need only the core runtime.
    If your package needs a runtime capability, declare it here, for
    example `"requires": ["http"]` for the HTTP extension. See the
-   [package specification](https://github.com/InauguralSystems/EigenScript/blob/main/docs/PACKAGE_SPEC.md).
+   [package specification](https://github.com/InauguralSystems/EigenScript/blob/main/docs/reference/PACKAGE_SPEC.md).
 4. Update this README and the entry point's banner comment.
 
 ## Develop locally
